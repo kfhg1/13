@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>استبيان رضا المستخدم</title>
+  <style>
+    body { font-family: Tahoma, sans-serif; background: #f5f5f5; padding: 30px; text-align: center; }
+    h2 { color: #006c35; }
+    form textarea {
+      width: 80%;
+      height: 120px;
+      padding: 10px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+      resize: vertical;
+    }
+    button {
+      margin-top: 15px;
+      padding: 10px 20px;
+      background-color: #006c35;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #004d24;
+    }
+  </style>
+</head>
+<body>
+  <h2>شاركنا رأيك في الخدمة</h2>
+  <form onsubmit="submitSurvey(event)">
+    <textarea placeholder="اكتب ملاحظاتك أو اقتراحاتك هنا..."></textarea><br>
+    <button type="submit">إرسال</button>
+  </form>
+  <p id="responseMsg" style="color: green; margin-top: 15px;"></p>
+
+  <script>
+    function submitSurvey(e) {
+      e.preventDefault();
+      document.getElementById('responseMsg').textContent = 'شكرًا لمشاركتك! تم إرسال ردك بنجاح.';
+    }
+  </script>
+</body>
+</html>
